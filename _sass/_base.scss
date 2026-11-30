@@ -1655,13 +1655,14 @@ mjx-container[jax="CHTML"][display="true"] {
   font-size: 1.15rem;
   font-weight: 600;
   margin-bottom: 0.8rem;
-  color: var(--global-text-color);
+  color: #000000;
   line-height: 1.4;
 }
 
 .research-item img {
   display: block;
   width: 100%;
+  max-width: 650px;
   aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: 8px;
@@ -1676,9 +1677,10 @@ mjx-container[jax="CHTML"][display="true"] {
 }
 
 .research-item p {
+  max-width: 650px;
   font-size: 0.9rem;
   line-height: 1.7;
-  color: var(--global-text-color-light);
+  color: #000000;
   margin-bottom: 0;
 }
 
@@ -1693,10 +1695,11 @@ mjx-container[jax="CHTML"][display="true"] {
   }
 
   .research-item img {
-    aspect-ratio: 16 / 9;
+    max-width: 100%;
   }
 
   .research-item p {
+    max-width: 100%;
     font-size: 0.875rem;
   }
 }

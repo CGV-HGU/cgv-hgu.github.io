@@ -79,29 +79,36 @@ nav_order: 5
 </script>
 
 <style>
-  /* Sidebar positioning */
-  .sticky-top {
-    top: 80px;
-    height: calc(100vh - 80px);
-    overflow-y: auto;
+
+/* Sidebar positioning */
+#toc-sidebar.sticky-top {
+  top: 80px;
+  height: calc(100vh - 80px);
+  overflow-y: auto;
+}
+
+/* Sidebar navigation */
+#toc-sidebar .nav-link {
+  cursor: pointer;
+  color: var(--global-text-color) !important;
+  padding-left: 0;
+}
+
+#toc-sidebar .nav-link:hover {
+  color: var(--global-theme-color) !important;
+  font-weight: bold;
+}
+
+/* Responsive adjustment */
+@media (max-width: 576px) {
+  #toc-sidebar.sticky-top {
+    position: static;
+    height: auto;
   }
-  .nav-link {
-    cursor: pointer;
-    color: black !important;
-    padding-left: 0; /* Pull text to the left edge of the column */
+
+  #toc-sidebar .nav-link {
+    padding-left: 1rem;
   }
-  .nav-link:hover {
-    color: var(--global-theme-color) !important;
-    font-weight: bold;
-  }
-  /* Responsive adjustment for small screens */
-  @media (max-width: 576px) {
-    .sticky-top {
-      position: static;
-      height: auto;
-    }
-    .nav-link {
-      padding-left: 1rem;
-    }
-  }
+}
+
 </style>

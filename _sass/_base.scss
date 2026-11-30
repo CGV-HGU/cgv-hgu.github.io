@@ -1723,3 +1723,20 @@ mjx-container[jax="CHTML"][display="true"] {
     max-width: 320px;
   }
 }
+
+
+/* Research Areas - Dark Mode Fix */
+
+.research-item h5,
+.research-text h5 {
+  color: var(--global-text-color) !important;
+}
+
+.research-item p,
+.research-text p {
+  color: var(--global-text-color) !important;
+}
+
+.research-dot {
+  background-color: var(--global-text-color) !important;
+}

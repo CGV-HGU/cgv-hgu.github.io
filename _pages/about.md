@@ -36,7 +36,7 @@ The CGV Lab at Handong Global University advances spatial intelligence through c
 - Advance intelligent visual analysis technologies for physical event detection, geometric measurement, and spatial understanding.
 
 
-#### Research Areas
+#### **Research Areas**
 
 <div class="research-areas">
 

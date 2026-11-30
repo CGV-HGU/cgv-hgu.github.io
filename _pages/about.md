@@ -42,7 +42,10 @@ The CGV Lab at Handong Global University advances spatial intelligence through c
 
   <div class="research-item">
     <div class="research-text">
-      <h5>Autonomous Robot Navigation & Spatial Intelligence</h5>
+      <h5>
+      <span class="research-dot"></span>
+      Autonomous Robot Navigation & Spatial Intelligence
+      </h5>
       <p>
         Unstructured Environments, Terrain Understanding,
         Traversability Estimation, Localization,
@@ -57,7 +60,10 @@ The CGV Lab at Handong Global University advances spatial intelligence through c
 
   <div class="research-item">
     <div class="research-text">
-      <h5>3D Reconstruction & Robotic Simulation</h5>
+      <h5>
+      3D Reconstruction & Robotic Simulation
+      <span class="research-dot"></span>
+      </h5>
       <p>
         Neural Rendering, Digital Twins, Physics-based Simulation,
         Autonomous Navigation Testing & Validation
@@ -71,7 +77,10 @@ The CGV Lab at Handong Global University advances spatial intelligence through c
 
   <div class="research-item">
     <div class="research-text">
-      <h5>Computer Vision & Intelligent Visual Analysis</h5>
+      <h5>
+      <span class="research-dot"></span>
+      Computer Vision & Intelligent Visual Analysis
+      </h5>
       <p>
         Collision Detection, Motion Analysis & Magnification,
         Image-based Measurement, Object Dimension Estimation

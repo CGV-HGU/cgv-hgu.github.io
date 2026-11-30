@@ -1689,6 +1689,26 @@ mjx-container[jax="CHTML"][display="true"] {
   border: 1px solid var(--global-divider-color);
 }
 
+.research-text h5 {
+  font-size: 1.1rem;
+  font-weight: 400;
+  margin-bottom: 0.7rem;
+  color: #000000;
+  line-height: 1.4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.research-dot {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  background-color: #000000;
+  border-radius: 50%;
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
   .research-item {

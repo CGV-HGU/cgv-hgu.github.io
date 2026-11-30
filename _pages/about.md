@@ -27,20 +27,20 @@ latest_posts:
 
 #### **About**
 
-The CGV Lab at Handong Global University develops intelligent systems to perceive and reconstruct the real world. Our research focuses on achieving reliable indoor autonomous driving through advanced perception and neural rendering technologies.
+The CGV Lab at Handong Global University advances spatial intelligence through computer vision, computer graphics, and robotics. Our research focuses on autonomous robot navigation in unstructured environments, realistic simulation for autonomous system development and validation, and intelligent visual analysis for understanding physical events and geometric properties of the real world.
 
 #### **Mission**
 
-- Research 3D perception and neural rendering for digital twins and realistic simulation.
-- Develop intelligent autonomous driving technologies for safer and more accurate navigation.
-- Explore computer vision and spatial intelligence for robust real-world understanding.
+- Develop reliable autonomous navigation technologies for robots operating in complex and unstructured environments.
+- Build realistic simulation environments for the development, testing, and validation of autonomous robotic systems.
+- Advance intelligent visual analysis technologies for physical event detection, geometric measurement, and spatial understanding.
+
 
 #### **Research Areas**
 
-- 3D Reconstruction & Neural Rendering (NeRF, 3D Gaussian Splatting, Digital Twins, Realistic Simulation)
-- Autonomous Systems (Indoor Autonomous Driving, Localization, Navigation, Motion Planning & Control)
-- Computer Vision & Intelligent Perception (Scene Understanding, 3D Perception, Sensor Fusion, Object Detection)
-- Geometric Computing & Spatial Intelligence (Geometric Vision, Spatial Analysis, Optimization, 3D Geometry)
+- **Autonomous Robot Navigation & Spatial Intelligence** (Unstructured Environments, Terrain Understanding, Traversability Estimation, Localization, Path Planning & Control)
+- **3D Reconstruction & Robotic Simulation** (Neural Rendering, Digital Twins, Physics-based Simulation, Autonomous Navigation Testing & Validation)
+- **Computer Vision & Intelligent Visual Analysis** (Collision Detection, Motion Analysis & Magnification, Image-based Measurement, Object Dimension Estimation)
 
 ---
 

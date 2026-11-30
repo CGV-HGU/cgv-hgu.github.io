@@ -36,44 +36,54 @@ The CGV Lab at Handong Global University advances spatial intelligence through c
 - Advance intelligent visual analysis technologies for physical event detection, geometric measurement, and spatial understanding.
 
 
-#### **Research Areas**
+#### Research Areas
 
 <div class="research-areas">
 
   <div class="research-item">
-    <h5>Autonomous Robot Navigation & Spatial Intelligence</h5>
-    <img src="/assets/img/about/1.jpg"
-         alt="Autonomous Robot Navigation & Spatial Intelligence">
-    <p>
-      Unstructured Environments, Terrain Understanding,
-      Traversability Estimation, Localization,
-      Path Planning & Control
-    </p>
+    <div class="research-text">
+      <h5>Autonomous Robot Navigation & Spatial Intelligence</h5>
+      <p>
+        Unstructured Environments, Terrain Understanding,
+        Traversability Estimation, Localization,
+        Path Planning & Control
+      </p>
+    </div>
+    <div class="research-image">
+      <img src="/assets/img/about/1.jpg"
+           alt="Autonomous Robot Navigation">
+    </div>
   </div>
 
   <div class="research-item">
-    <h5>3D Reconstruction & Robotic Simulation</h5>
-    <img src="/assets/img/about/2.jpg"
-         alt="3D Reconstruction & Robotic Simulation">
-    <p>
-      Neural Rendering, Digital Twins, Physics-based Simulation,
-      Autonomous Navigation Testing & Validation
-    </p>
+    <div class="research-text">
+      <h5>3D Reconstruction & Robotic Simulation</h5>
+      <p>
+        Neural Rendering, Digital Twins, Physics-based Simulation,
+        Autonomous Navigation Testing & Validation
+      </p>
+    </div>
+    <div class="research-image">
+      <img src="/assets/img/about/2.jpg"
+           alt="3D Reconstruction & Robotic Simulation">
+    </div>
   </div>
 
   <div class="research-item">
-    <h5>Computer Vision & Intelligent Visual Analysis</h5>
-    <img src="/assets/img/about/3.jpg"
-         alt="Computer Vision & Intelligent Visual Analysis">
-    <p>
-      Collision Detection, Motion Analysis & Magnification,
-      Image-based Measurement, Object Dimension Estimation
-    </p>
+    <div class="research-text">
+      <h5>Computer Vision & Intelligent Visual Analysis</h5>
+      <p>
+        Collision Detection, Motion Analysis & Magnification,
+        Image-based Measurement, Object Dimension Estimation
+      </p>
+    </div>
+    <div class="research-image">
+      <img src="/assets/img/about/3.jpg"
+           alt="Computer Vision & Intelligent Visual Analysis">
+    </div>
   </div>
 
 </div>
-
-
 ---
 
 ## <!-- <hr style="border: 0; height: 2px; background: linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,0.2), rgba(0,0,0,0)); margin: 50px 0;"> -->

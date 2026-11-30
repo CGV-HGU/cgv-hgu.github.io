@@ -61,8 +61,8 @@ The CGV Lab at Handong Global University advances spatial intelligence through c
   <div class="research-item">
     <div class="research-text">
       <h5>
-      3D Reconstruction & Robotic Simulation
       <span class="research-dot"></span>
+      3D Reconstruction & Robotic Simulation
       </h5>
       <p>
         Neural Rendering, Digital Twins, Physics-based Simulation,

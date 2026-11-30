@@ -1633,3 +1633,70 @@ mjx-container[jax="CHTML"][display="true"] {
     font-size: 2.5rem;
   }
 }
+
+
+/* ========================================
+   Research Areas Section Styles
+   ======================================== */
+
+.research-areas {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.research-item {
+  width: 100%;
+}
+
+.research-item h5 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: var(--global-text-color);
+  line-height: 1.4;
+}
+
+.research-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+  border: 1px solid var(--global-divider-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.research-item img:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.research-item p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--global-text-color-light);
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .research-areas {
+    gap: 1.5rem;
+  }
+
+  .research-item h5 {
+    font-size: 1.05rem;
+  }
+
+  .research-item img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .research-item p {
+    font-size: 0.875rem;
+  }
+}

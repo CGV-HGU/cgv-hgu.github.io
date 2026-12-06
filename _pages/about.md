@@ -18,7 +18,19 @@ video_title: Lab at a Glance
 additional_video_title: Research Highlights
 
 # Articles
-articles: []
+articles:
+  - title: "한동대, 남극 탐사·작업용 휴머노이드 로봇 개발 참여"
+    source: "경북도민일보"
+    date: "2026.11.30"
+    image: "assets/img/article/article-1.jpg"
+    url: "https://www.hidomin.com/news/articleView.html?idxno=731711"
+
+  - title: "한동대·지엠디소프트, CCTV 한 장으로 물체 크기 측정…제품화까지"
+    source: "경북도민일보"
+    date: "2026.09.15"
+    image: "assets/img/article/article-2.jpg"
+    url: "https://www.hidomin.com/news/articleView.html?idxno=721231"
+
 
 selected_papers: false
 social: false

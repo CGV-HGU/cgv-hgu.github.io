@@ -2,97 +2,222 @@
 layout: about
 title: about
 permalink: /
+
 subtitle: Computer Graphics and Vision Lab @ <a href='https://handong.edu/'>Handong Global University</a>.
-video: assets/video/edited_CGV_VID.mp4
 
 profile:
   align: right
   image: CGV_LOGO.png
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: false # includes social icons at the bottom of the page
+video: assets/video/edited_CGV_VID.mp4
+additional_video: assets/video/introduce_video.mp4
+
+video_title: Lab at a Glance
+additional_video_title: Research Highlights
+
+# Articles
+articles: []
+
+selected_papers: false
+social: false
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true
+  scrollable: true
+  limit: 5
 
 latest_posts:
   enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  scrollable: true
+  limit: 3
 ---
 
-#### **About**
+<!-- About -->
 
+<h2>About</h2>
+
+<p>
 The CGV Lab at Handong Global University advances spatial intelligence through computer vision, computer graphics, and robotics. Our research focuses on autonomous robot navigation in unstructured environments, realistic simulation for autonomous system development and validation, and intelligent visual analysis for understanding physical events and geometric properties of the real world.
-
-#### **Mission**
-
-- Develop reliable autonomous navigation technologies for robots operating in complex and unstructured environments.
-- Build realistic simulation environments for the development, testing, and validation of autonomous robotic systems.
-- Advance intelligent visual analysis technologies for physical event detection, geometric measurement, and spatial understanding.
+</p>
 
 
-#### **Research Areas**
+<!-- Mission + Articles -->
+
+<div class="mission-articles-layout">
+
+  <section class="mission-content">
+
+    <h2>Mission</h2>
+
+    <ul>
+      <li>Develop reliable autonomous navigation technologies for robots operating in complex and unstructured environments.</li>
+
+      <li>Build realistic simulation environments for the development, testing, and validation of autonomous robotic systems.</li>
+
+      <li>Advance intelligent visual analysis technologies for physical event detection, geometric measurement, and spatial understanding.</li>
+    </ul>
+
+  </section>
+
+
+  <section class="articles-section">
+
+    <h2>Articles</h2>
+
+    <div class="article-list">
+
+      {% for article in page.articles %}
+
+        <a class="article-card"
+           href="{{ article.url }}"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <img class="article-thumbnail"
+               src="{{ article.image | relative_url }}"
+               alt="{{ article.title }}">
+
+          <div class="article-info">
+
+            <div class="article-title">
+              {{ article.title }}
+            </div>
+
+            <div class="article-meta">
+              {{ article.source }}{% if article.date %} · {{ article.date }}{% endif %}
+            </div>
+
+          </div>
+
+        </a>
+
+      {% else %}
+
+        <p class="article-empty">
+          Research-related news and articles will be added here.
+        </p>
+
+      {% endfor %}
+
+    </div>
+
+  </section>
+
+</div>
+
+
+<!-- Lab at a Glance -->
+
+<section class="lab-videos">
+
+  <h2>Lab at a Glance</h2>
+
+  <div class="lab-video-grid">
+
+    <div class="lab-video-item">
+
+      {% include video.liquid path=page.video class="img-fluid rounded z-depth-1" controls=true autoplay=false loop=false muted=false width="100%" %}
+
+      <div class="lab-video-caption">
+        {{ page.video_title }}
+      </div>
+
+    </div>
+
+
+    <div class="lab-video-item">
+
+      {% include video.liquid path=page.additional_video class="img-fluid rounded z-depth-1" controls=true autoplay=false loop=false muted=false width="100%" %}
+
+      <div class="lab-video-caption">
+        {{ page.additional_video_title }}
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- Research Areas -->
+
+<h2>Research Areas</h2>
 
 <div class="research-areas">
 
   <div class="research-item">
+
     <div class="research-text">
+
       <h5>
-      <span class="research-dot"></span>
-      Autonomous Robot Navigation & Spatial Intelligence
+        <span class="research-dot"></span>
+        Autonomous Robot Navigation & Spatial Intelligence
       </h5>
+
       <p>
         Unstructured Environments, Terrain Understanding,
         Traversability Estimation, Localization,
         Path Planning & Control
       </p>
+
     </div>
+
     <div class="research-image">
       <img src="/assets/img/about/1.jpg"
            alt="Autonomous Robot Navigation">
     </div>
+
   </div>
 
+
   <div class="research-item">
+
     <div class="research-text">
+
       <h5>
-      <span class="research-dot"></span>
-      3D Reconstruction & Robotic Simulation
+        <span class="research-dot"></span>
+        3D Reconstruction & Robotic Simulation
       </h5>
+
       <p>
         Neural Rendering, Digital Twins, Physics-based Simulation,
         Autonomous Navigation Testing & Validation
       </p>
+
     </div>
+
     <div class="research-image">
       <img src="/assets/img/about/2.jpg"
            alt="3D Reconstruction & Robotic Simulation">
     </div>
+
   </div>
 
+
   <div class="research-item">
+
     <div class="research-text">
+
       <h5>
-      <span class="research-dot"></span>
-      Computer Vision & Intelligent Visual Analysis
+        <span class="research-dot"></span>
+        Computer Vision & Intelligent Visual Analysis
       </h5>
+
       <p>
         Collision Detection, Motion Analysis & Magnification,
         Image-based Measurement, Object Dimension Estimation
       </p>
+
     </div>
+
     <div class="research-image">
       <img src="/assets/img/about/3.jpg"
            alt="Computer Vision & Intelligent Visual Analysis">
     </div>
+
   </div>
 
 </div>
----
-
-## <!-- <hr style="border: 0; height: 2px; background: linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,0.2), rgba(0,0,0,0)); margin: 50px 0;"> -->

@@ -1,61 +1,48 @@
 ---
 layout: default
 ---
+
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-    {% if site.title == 'blank' %}
-      <span style="font-weight: 600;">{{ site.first_name }}</span>
-      {{ site.middle_name }}
-      {{ site.last_name }}
-    {% else %}
-      <span style="font-weight: 600;">
-        <span style="color: #ff4d4d !important;">C</span><span style="color: #00b83f !important;">G</span><span style="color: #1677ff !important;">V</span> Lab
-      </span>
+
+  <!-- Header: CGV Lab Title + Logo -->
+  <header class="post-header about-header">
+    <div class="about-header-text">
+      <h1 class="post-title">
+        {% if site.title == 'blank' %}
+          <span style="font-weight: 600;">{{ site.first_name }}</span>
+          {{ site.middle_name }}
+          {{ site.last_name }}
+        {% else %}
+          <span style="font-weight: 600;">
+            <span style="color: #ff4d4d !important;">C</span><span style="color: #00b83f !important;">G</span><span style="color: #1677ff !important;">V</span> Lab
+          </span>
+        {% endif %}
+      </h1>
+      <p class="desc">{{ page.subtitle }}</p>
+    </div>
+
+    {% if page.profile.image %}
+      {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+      <div class="about-header-logo">
+        <img src="{{ profile_image_path | relative_url }}"
+             alt="CGV Lab Logo">
+      </div>
     {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
   </header>
 
   <article>
-    <div class="row m-0 align-items-stretch">
-      <div class="col-md-6 p-0 pr-md-4">
-        <div class="clearfix">{{ content }}</div>
-      </div>
 
-      <div class="col-md-6 p-0 d-flex flex-column">
-        {% if page.profile %}
-          <div class="profile-sidebar mb-4 text-center">
-            {% if page.profile.image %}
-              {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-              {% if page.profile.image_circular %}
-                {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-              {% else %}
-                {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
-              {% endif %}
-              <img src="{{ profile_image_path | relative_url }}" class="{{ profile_image_class }} mb-2" style="max-width: 40%;" alt="{{ page.profile.image }}">
-            {% endif %}
-            {% if page.profile.more_info %}
-              <div class="more-info" style="font-size: 0.8rem;">{{ page.profile.more_info }}</div>
-            {% endif %}
-          </div>
-        {% endif %}
-
-        {% if page.video %}
-          <div class="video-sidebar mt-auto">
-            <div class="text-center mb-1" style="font-size: 0.8rem; color: var(--global-text-color-light);">Lab at a Glance</div>
-            <div class="video-container">
-              {% include video.liquid path=page.video class="img-fluid rounded z-depth-1" controls=false autoplay=true loop=true muted=true width="100%" %}
-            </div>
-          </div>
-        {% endif %}
-      </div>
+    <!-- About, Mission, Articles, Videos, Research Areas -->
+    <div class="about-content">
+      {{ content }}
     </div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2 class="mt-5">
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit"><strong>News</strong></a>
+        <a href="{{ '/news/' | relative_url }}" style="color: inherit">
+          <strong>News</strong>
+        </a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}
@@ -63,7 +50,9 @@ layout: default
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
       <h2 class="mt-5">
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
+        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">
+          latest posts
+        </a>
       </h2>
       {% include latest_posts.liquid %}
     {% endif %}
@@ -71,7 +60,9 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2 class="mt-5">
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">
+          selected publications
+        </a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
@@ -87,25 +78,277 @@ layout: default
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
       {% include newsletter.liquid center=true %}
     {% endif %}
+
   </article>
 </div>
 
 <style>
-  .profile-sidebar img {
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+/* ========================================
+   Header: Title + Logo
+   ======================================== */
+
+.about-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.about-header-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.about-header-text .post-title {
+  margin-bottom: 0.4rem;
+}
+
+.about-header-logo {
+  flex: 0 0 150px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.about-header-logo img {
+  display: block;
+  width: 140px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ========================================
+   Full Width About Content
+   ======================================== */
+
+.about-content {
+  width: 100%;
+}
+
+.about-content h2 {
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* ========================================
+   Mission + Articles
+   ======================================== */
+
+.mission-articles-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.mission-content,
+.articles-section {
+  min-width: 0;
+}
+
+.mission-content ul {
+  padding-left: 1.4rem;
+}
+
+.mission-content li {
+  margin-bottom: 0.7rem;
+  line-height: 1.7;
+}
+
+/* ========================================
+   Articles
+   ======================================== */
+
+.article-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.article-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  text-decoration: none !important;
+  color: var(--global-text-color) !important;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.article-card:hover {
+  background-color: var(--global-bg-color);
+  transform: translateY(-2px);
+}
+
+.article-thumbnail {
+  flex: 0 0 110px;
+  width: 110px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.article-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.article-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.45;
+  margin-bottom: 0.4rem;
+  color: var(--global-text-color);
+}
+
+.article-meta {
+  font-size: 0.78rem;
+  color: var(--global-text-color-light);
+}
+
+/* ========================================
+   Lab at a Glance: Two Videos
+   ======================================== */
+
+.lab-videos {
+  margin-top: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.lab-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.lab-video-item {
+  min-width: 0;
+}
+
+.lab-video-item video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.lab-video-caption {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 0.6rem;
+  color: var(--global-text-color);
+  text-align: center;
+}
+
+/* ========================================
+   Research Areas: 70 / 30
+   ======================================== */
+
+.research-areas {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.research-item {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(180px, 3fr);
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+.research-text {
+  min-width: 0;
+}
+
+.research-text h5 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-bottom: 0.7rem;
+  color: var(--global-text-color) !important;
+}
+
+.research-text p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+  color: var(--global-text-color) !important;
+}
+
+.research-dot {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--global-text-color);
+}
+
+.research-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--global-divider-color);
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+
+@media (max-width: 768px) {
+
+  .about-header {
+    gap: 1rem;
   }
-  .video-container video {
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+
+  .about-header-logo {
+    flex: 0 0 100px;
   }
-  @media (max-width: 768px) {
-    .col-md-6 {
-      margin-bottom: 2rem;
-    }
-    .pr-md-4 {
-      padding-right: 0 !important;
-    }
-    .video-sidebar {
-      margin-top: 2rem !important;
-    }
+
+  .about-header-logo img {
+    width: 100px;
   }
+
+  .mission-articles-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .lab-video-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .research-item {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .research-image {
+    max-width: 350px;
+  }
+
+  .article-thumbnail {
+    flex-basis: 90px;
+    width: 90px;
+  }
+}
+
 </style>

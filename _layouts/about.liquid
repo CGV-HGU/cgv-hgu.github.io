@@ -3,8 +3,16 @@ layout: default
 ---
 <div class="post">
   <header class="post-header">
-    <h1 class="post-title cgv-brand-title">
-  <span class="cgv-c">C</span><span class="cgv-g">G</span><span class="cgv-v">V</span> Lab
+    <h1 class="post-title">
+    {% if site.title == 'blank' %}
+      <span style="font-weight: 600;">{{ site.first_name }}</span>
+      {{ site.middle_name }}
+      {{ site.last_name }}
+    {% else %}
+      <span style="font-weight: 600;">
+        <span style="color: #ff4d4d !important;">C</span><span style="color: #00b83f !important;">G</span><span style="color: #1677ff !important;">V</span> Lab
+      </span>
+    {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
   </header>

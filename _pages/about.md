@@ -14,7 +14,7 @@ profile:
 video: assets/video/edited_CGV_VID.mp4
 additional_video: assets/video/introduce_video.mp4
 
-video_title: Lab at a Glance
+video_title: Research Highlights
 additional_video_title: Research Highlights
 
 # Articles

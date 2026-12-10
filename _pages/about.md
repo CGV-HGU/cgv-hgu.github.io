@@ -12,10 +12,10 @@ profile:
   more_info: >
 
 video: assets/video/edited_CGV_VID.mp4
-additional_video: assets/video/introduce_video.mp4
+additional_video: assets/video/motion_amplification.mp4
 
-video_title: Research Highlights
-additional_video_title: Research Highlights
+video_title: ESCAPE Nav
+additional_video_title: Motion Amplification
 
 # Articles
 articles:

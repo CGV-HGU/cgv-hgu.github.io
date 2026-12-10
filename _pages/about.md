@@ -12,7 +12,7 @@ profile:
   more_info: >
 
 video: assets/video/edited_CGV_VID.mp4
-additional_video: assets/video/motion_amplification.mp4
+additional_video: assets/video/motion_ampliflication.mp4
 
 video_title: ESCAPE Nav
 additional_video_title: Motion Amplification

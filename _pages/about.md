@@ -7,15 +7,17 @@ subtitle: Computer Graphics and Vision Lab @ <a href='https://handong.edu/'>Hand
 
 profile:
   align: right
-  image: CGVlogonew.png
+  image: CGV_LOGO.png
   image_circular: false
   more_info: >
 
-video: assets/video/edited_CGV_VID.mp4
-additional_video: assets/video/M_A.mp4
+video: assets/video/CGV_edited1_EscapeNav.mp4
+additional_video: assets/video/CGV_edited2_MotionAmp.mp4
+third_video: assets/video/IsaacSimAntarctic.mp4
 
 video_title: ESCAPE Nav
 additional_video_title: Motion Amplification
+third_video_title: Antarctic Simulation in Isaac Sim
 
 # Articles
 articles:
@@ -30,7 +32,6 @@ articles:
     date: "2026.09.15"
     image: "assets/img/article/article-2.jpg"
     url: "https://www.hidomin.com/news/articleView.html?idxno=721231"
-
 
 selected_papers: false
 social: false
@@ -145,6 +146,17 @@ The CGV Lab at Handong Global University advances spatial intelligence through c
 
       <div class="lab-video-caption">
         {{ page.additional_video_title }}
+      </div>
+
+    </div>
+
+
+    <div class="lab-video-item">
+
+      {% include video.liquid path=page.third_video class="img-fluid rounded z-depth-1" controls=true autoplay=false loop=false muted=false width="100%" %}
+
+      <div class="lab-video-caption">
+        {{ page.third_video_title }}
       </div>
 
     </div>

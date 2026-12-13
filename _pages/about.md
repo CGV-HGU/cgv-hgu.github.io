@@ -13,7 +13,7 @@ profile:
 
 video: assets/video/CGV_edited1_EscapeNav.mp4
 additional_video: assets/video/CGV_edited2_MotionAmp.mp4
-third_video: assets/video/IsaacSimAntarctic.mp4
+third_video: assets/video/CGV_edited3_IsaacSimAntarctic.mp4
 
 video_title: ESCAPE Nav
 additional_video_title: Motion Amplification

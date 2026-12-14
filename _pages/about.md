@@ -7,7 +7,7 @@ subtitle: Computer Graphics and Vision Lab @ <a href='https://handong.edu/'>Hand
 
 profile:
   align: right
-  image: CGV_edotedlogo.png
+  image: CGV_editedlogo.png
   image_circular: false
   more_info: >
 
